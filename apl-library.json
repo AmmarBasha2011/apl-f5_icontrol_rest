@@ -1,20 +1,20 @@
 {
-  "name": "f5_icontrol_rest",
-  "package": "f5-icontrol-rest",
-  "version": "1.0.0",
-  "title": "مكتبة f5_icontrol_rest — مكتبة icontrol للغة APL للغة APL",
-  "description": "مكتبة icontrol للغة APL. كلمات عربية للغة APL تلف حزمة icontrol.",
-  "entry": "f5_icontrol_rest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "f5-icontrol-rest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "f5_icontrol_rest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-f5_icontrol_rest"
+ "name": "f5_icontrol_rest",
+ "package": "f5-icontrol-rest",
+ "version": "1.0.0",
+ "title": "مكتبة f5_icontrol_rest للغة APL",
+ "description": "مكتبة icontrol للغة APL. كلمات عربية للغة APL تلف حزمة icontrol.",
+ "entry": "f5_icontrol_rest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "f5-icontrol-rest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "f5_icontrol_rest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-f5_icontrol_rest"
 }
